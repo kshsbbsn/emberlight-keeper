@@ -59,7 +59,7 @@ export function stageShot(name, game) {
     g.flags.lampOiled = true;
     g.flags.lensCleaned = true;
     g.flags.lampLit = true;
-    g.solved = 6;
+    g.solved = 7; // every puzzle done: key, oil, door, chest, oiling, lens, lighting
     g.mara.x = 760;
     g.mara.facing = 1;
     g.ending = { at: -10 }; // long enough ago that the card is fully visible
